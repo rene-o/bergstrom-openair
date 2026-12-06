@@ -1,0 +1,13 @@
+11:39 UTC power on (2nd tap; 1st tap no response) -> AUTO 23.0
+~11:42:10 temp change (panel), ~11:42:18 switched to FAN mode
+step1: IR remote: wake press + up -> fan speed 2 (reported ~11:44-11:45)
+11:49:42 recorder restarted (12 buffered frames re-logged with restart time); gap only seconds
+step2: IR wake+up -> 3, up -> 4, later down = wake only (display asleep), still 4 (reported ~11:5x)
+step3: IR wake + down -> fan 3 (reported 11:53:13)
+step4: IR wake + down -> fan 2 (reported 11:54:56)
+step5: IR wake + down -> fan 1 (reported 11:56:34)
+step6: IR mode x2 -> AUTO 25.0 (reported 11:58:21)
+step7: IR up x3 (wake, open setting/blue, +0.5) -> AUTO 25.5 (reported 12:01:20)
+step8: IR down x3 -> AUTO 25.0 (reported 12:03:00)
+step9: IR mode x2 (wake, AUTO->ECO) (reported 12:04:58)
+step10: panel power x2 -> off/standby (reported 12:07:19)

@@ -1,0 +1,6 @@
+S1 12:54:58 UTC panel power on -> AUTO 23.0
+S2 panel: wake, open setting, +0.5 -> 23.5, then mode -> ECO (reported 12:58:15)
+S3 panel: down x3 (wake, open, -0.5) -> ECO 23.0 (reported 12:59:40)
+S4 panel: mode x2 (wake, ECO->FAN) (reported 13:00:51)
+S5 panel: up x5 (wake + 4 steps) -> FAN 5 (reported 13:02:16)
+S6 panel: power x2 -> standby (reported 13:04:00)
